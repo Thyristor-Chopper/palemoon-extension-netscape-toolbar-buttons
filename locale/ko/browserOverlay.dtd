@@ -1,0 +1,15 @@
+<!ENTITY netscapetoolbar.search.label "검색">
+<!ENTITY netscapetoolbar.search.tooltip "인터넷 검색">
+<!ENTITY netscapetoolbar.guide.label "안내서">
+<!ENTITY netscapetoolbar.guide.tooltip "인터넷에서 관심있는 곳">
+<!ENTITY netscapetoolbar.security.label "보안">
+<!ENTITY netscapetoolbar.security.tooltip "보안 정보 표시">
+<!ENTITY netscapetoolbar.location.label "위치:">
+<!ENTITY netscapetoolbar.relateditems.label "관련 항목">
+<!ENTITY netscapetoolbar.relateditems.tooltip "현재 웹 사이트 관련 항목">
+<!ENTITY netscapetoolbar.unavailable "사용가능한 것이 없음">
+<!ENTITY netscapetoolbar.theinternet.label "인터넷">
+<!ENTITY netscapetoolbar.people.label "사람들">
+<!ENTITY netscapetoolbar.yellowpages.label "분야별 검색">
+<!ENTITY netscapetoolbar.whatsnew.label "최신 사이트">
+<!ENTITY netscapetoolbar.whatscool.label "가볼만한 사이트">

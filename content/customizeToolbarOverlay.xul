@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+
+<?xml-stylesheet href="chrome://netscapetoolbarbuttons/skin/browser.css" type="text/css"?>
+
+<!DOCTYPE overlay>
+
+<overlay id="customize-toolbar-overlay"></overlay>

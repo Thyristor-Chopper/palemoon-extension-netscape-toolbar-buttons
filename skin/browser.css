@@ -1,0 +1,55 @@
+#start-search-button {
+	list-style-image: url('chrome://netscapetoolbarbuttons/skin/search.png');
+	-moz-image-region: rect(0, 23px, 24px, 0);
+}
+
+#start-search-button[disabled="true"] {
+	-moz-image-region: rect(24px, 23px, 48px, 0);
+}
+
+#start-search-button:hover {
+	-moz-image-region: rect(48px, 23px, 72px, 0);
+}
+
+#start-search-button:hover:active {
+	-moz-image-region: rect(72px, 23px, 96px, 0);
+}
+
+#guide-button {
+	list-style-image: url('chrome://netscapetoolbarbuttons/skin/guide.png');
+	-moz-image-region: rect(0, 23px, 24px, 0);
+}
+
+#guide-button[disabled="true"] {
+	-moz-image-region: rect(24px, 23px, 48px, 0);
+}
+
+#guide-button:hover {
+	-moz-image-region: rect(48px, 23px, 72px, 0);
+}
+
+#guide-button:hover:active {
+	-moz-image-region: rect(72px, 23px, 96px, 0);
+}
+
+#security-button {
+	list-style-image: url('chrome://netscapetoolbarbuttons/skin/security.png');
+	-moz-image-region: rect(0, 23px, 24px, 0);
+}
+
+#security-button[disabled="true"] {
+	-moz-image-region: rect(24px, 23px, 48px, 0);
+}
+
+#security-button:hover {
+	-moz-image-region: rect(48px, 23px, 72px, 0);
+}
+
+#security-button:hover:active {
+	-moz-image-region: rect(72px, 23px, 96px, 0);
+}
+
+#related-items {
+	list-style-image: url('chrome://netscapetoolbarbuttons/skin/related.png');
+	-moz-image-region: initial;
+}

@@ -1,0 +1,15 @@
+<!ENTITY netscapetoolbar.search.label "Search">
+<!ENTITY netscapetoolbar.search.tooltip "Search on the internet">
+<!ENTITY netscapetoolbar.guide.label "Guide">
+<!ENTITY netscapetoolbar.guide.tooltip "Interesting places on the internet">
+<!ENTITY netscapetoolbar.security.label "Security">
+<!ENTITY netscapetoolbar.security.tooltip "Show security information">
+<!ENTITY netscapetoolbar.location.label "Location:">
+<!ENTITY netscapetoolbar.relateditems.label "What's Related">
+<!ENTITY netscapetoolbar.relateditems.tooltip "Items related to this website">
+<!ENTITY netscapetoolbar.unavailable "Nothing available">
+<!ENTITY netscapetoolbar.theinternet.label "The Internet">
+<!ENTITY netscapetoolbar.people.label "People">
+<!ENTITY netscapetoolbar.yellowpages.label "Yellow Pages">
+<!ENTITY netscapetoolbar.whatsnew.label "What's New">
+<!ENTITY netscapetoolbar.whatscool.label "What's Cool">

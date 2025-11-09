@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+
+<?xml-stylesheet href="chrome://netscapetoolbarbuttons/skin/browser.css" type="text/css"?>
+<?xml-stylesheet href="chrome://browser/skin/browser.css" type="text/css"?>
+
+<!DOCTYPE overlay SYSTEM "chrome://netscapetoolbarbuttons/locale/browserOverlay.dtd">
+
+<overlay id="netscape-toolbar-buttons-overlay" xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul">
+	<toolbarpalette id="BrowserToolbarPalette">
+		<toolbarbutton id="start-search-button" class="toolbarbutton-1 chromeclass-toolbar-additional" oncommand="openSearchPage();" label="&netscapetoolbar.search.label;" tooltiptext="&netscapetoolbar.search.tooltip;" removable="true" />
+		<toolbarbutton id="guide-button" class="toolbarbutton-1 chromeclass-toolbar-additional" oncommand="if(event.target == this) guideTheInternet();" label="&netscapetoolbar.guide.label;" tooltiptext="&netscapetoolbar.guide.tooltip;" removable="true" type="menu-button">
+			<menupopup id="other-guides-menu">
+				<menuitem label="&netscapetoolbar.theinternet.label;" oncommand="guideTheInternet();" />
+				<menuitem label="&netscapetoolbar.people.label;" oncommand="guidePeople();" />
+				<menuitem label="&netscapetoolbar.yellowpages.label;" oncommand="guideYellowPages();" />
+				<menuitem label="&netscapetoolbar.whatsnew.label;" oncommand="guideWhatsNew();" />
+				<menuitem label="&netscapetoolbar.whatscool.label;" oncommand="guideWhatsCool();" />
+			</menupopup>
+		</toolbarbutton>
+		<toolbarbutton id="security-button" class="toolbarbutton-1 chromeclass-toolbar-additional" oncommand="displaySecurityInfo();" label="&netscapetoolbar.security.label;" tooltiptext="&netscapetoolbar.security.tooltip;" removable="true" />
+		<toolbarbutton id="related-items" class="toolbarbutton-1 chromeclass-toolbar-additional" type="menu" label="&netscapetoolbar.relateditems.label;" tooltiptext="" removable="true">
+			<menupopup id="related-items-menu">
+				<menuitem label="&netscapetoolbar.unavailable;" disabled="true" />
+			</menupopup>
+		</toolbarbutton>
+	</toolbarpalette>
+	
+	<toolbaritem id="urlbar-container">
+		<label value="&netscapetoolbar.location.label;" insertbefore="urlbar" />
+	</toolbaritem>
+	
+	<script type="application/javascript" src="chrome://netscapetoolbarbuttons/content/browserOverlay.js" />
+</overlay>
