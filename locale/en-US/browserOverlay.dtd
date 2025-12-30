@@ -13,3 +13,6 @@
 <!ENTITY netscapetoolbar.yellowpages.label "Yellow Pages">
 <!ENTITY netscapetoolbar.whatsnew.label "What's New">
 <!ENTITY netscapetoolbar.whatscool.label "What's Cool">
+<!ENTITY netscapetoolbar.mail.label "Mail">
+<!ENTITY netscapetoolbar.radio.label "Radio">
+<!ENTITY netscapetoolbar.netscape.label "Netscape">

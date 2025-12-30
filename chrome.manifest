@@ -5,4 +5,4 @@ locale	netscapetoolbarbuttons	en-US		locale/en-US/
 locale	netscapetoolbarbuttons	ko			locale/ko/
 
 overlay	chrome://browser/content/browser.xul			chrome://netscapetoolbarbuttons/content/browserOverlay.xul
-overlay chrome://global/content/customizeToolbar.xul	chrome://netscapetoolbarbuttons/content/customizeToolbarOverlay.xul
+style	chrome://global/content/customizeToolbar.xul	chrome://netscapetoolbarbuttons/skin/browser.css

@@ -13,3 +13,6 @@
 <!ENTITY netscapetoolbar.yellowpages.label "분야별 검색">
 <!ENTITY netscapetoolbar.whatsnew.label "최신 사이트">
 <!ENTITY netscapetoolbar.whatscool.label "가볼만한 사이트">
+<!ENTITY netscapetoolbar.mail.label "메일">
+<!ENTITY netscapetoolbar.radio.label "라디오">
+<!ENTITY netscapetoolbar.netscape.label "Netscape">
